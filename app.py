@@ -1,7 +1,7 @@
 import gradio
 from groq import Groq
 
-client = Groq(api_key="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")
+client = Groq(api_key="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")
 
 
 # Initialize system prompt
